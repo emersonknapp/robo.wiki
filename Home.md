@@ -22,4 +22,15 @@ Raspberry Pi 3 B+ for main compute
 ### Joystick
 Low-frequency (900MHz) tranceiver on joystick
 
-Would like to use this design for inspiration https://howtomechatronics.com/projects/diy-arduino-rc-transmitter/
+Use this design for inspiration https://howtomechatronics.com/projects/diy-arduino-rc-transmitter/
+
+### Voice control
+Integrate deepspeech to order the robot around https://github.com/RichardKelley/unr_deepspeech
+
+### Localization & Mapping
+Connect to Cartographer running on desktop over WiFi
+
+### Navigation
+Use ROS2 nav2 package to plan paths
+
+### Sensors
