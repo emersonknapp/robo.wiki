@@ -10,6 +10,10 @@ https://www.thingiverse.com/thing:652851/files
 ### Power 
 Separate compute battery and motor battery
 
+Motors directly to battery power
+
+Compute on buck step-down to USB 5V
+
 ### Compute
 Arduino Uno for motors
 
