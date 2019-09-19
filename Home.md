@@ -25,6 +25,7 @@ Low-frequency (900MHz) tranceiver on joystick
 Use this design for inspiration https://howtomechatronics.com/projects/diy-arduino-rc-transmitter/
 
 ### Voice control
+Keyword detector https://snowboy.kitt.ai/
 Integrate deepspeech to order the robot around https://github.com/RichardKelley/unr_deepspeech
 
 ### Localization & Mapping
